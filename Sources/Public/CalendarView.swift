@@ -981,6 +981,7 @@ public final class CalendarView: UIView {
     guard
       let framesForVisibleMonths = visibleItemsDetails?.framesForVisibleMonths,
       let firstVisibleMonth = visibleMonthRange?.lowerBound,
+      content.monthRange.contains(firstVisibleMonth),
       let frameOfFirstVisibleMonth = framesForVisibleMonths[firstVisibleMonth]
     else {
       return
